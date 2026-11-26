@@ -3,9 +3,11 @@ theme: ./slidev-theme-aalto-scicomp
 themeConfig:
   palette: aalto-classic
   titles: aalto
+  wordmark: "Aalto University | Aalto Scientific Computing"
   credit:
     text: Enrico Glerean · CC BY 4.0
-    url: https://eglerean.github.io/
+    url: https://doi.org/10.5281/zenodo.24565154
+    label: doi:10.5281/zenodo.24565154
   download:
     url: /Glerean_2026_AItools_ResearchIntegrity.pdf
     text: Download PDF
@@ -16,6 +18,7 @@ info: |
   Slides by Enrico Glerean (https://eglerean.github.io/), CC BY 4.0.
   Course: LC-L1000 Research Ethics for Doctoral Students
   Source: https://github.com/eglerean/genAI_researchintegrity
+  DOI: https://doi.org/10.5281/zenodo.24565154
 keywords: generative AI, AI tools, research integrity, research ethics, Enrico Glerean, https://eglerean.github.io/
 layout: cover
 class: no-footer
@@ -33,7 +36,7 @@ Responsible conduct of research with generative AI tools
 ::presenter::
 **Enrico Glerean**, Staff Scientist, Aalto University, October 2026
 
-<div class="license-line"><CcBy /> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/eglerean/genAI_researchintegrity" class="gh-link" title="Slides on GitHub" aria-label="Slides on GitHub"><carbon-logo-github class="gh-icon" /></a></div>
+<div class="license-line"><CcBy /> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="https://github.com/eglerean/genAI_researchintegrity" class="gh-link" title="Slides on GitHub" aria-label="Slides on GitHub"><carbon-logo-github class="gh-icon" /></a> · <a href="https://eglerean.github.io/genAI_researchintegrity/Glerean_2026_AItools_ResearchIntegrity.pdf">PDF</a> · <a href="https://doi.org/10.5281/zenodo.24565154">doi:10.5281/zenodo.24565154</a></div>
 
 <style>
 h1 { font-size: 2.5rem !important; line-height: 1.1 !important; }

@@ -19,13 +19,13 @@ const dateStr = `${today.getDate()}.${today.getMonth() + 1}.${today.getFullYear(
     <div class="asc-footer-left">
       <img :src="logoSrc" alt="Aalto University" class="asc-footer-logo" />
       <span class="asc-footer-divider" />
-      <span class="asc-footer-wordmark">Aalto Scientific Computing</span>
+      <span class="asc-footer-wordmark">{{ $slidev.themeConfigs?.wordmark || 'Aalto Scientific Computing' }}</span>
     </div>
     <div class="asc-footer-right">
       <!-- Optional credit line, set in the deck headmatter:
-           themeConfig: { credit: { text: 'Name · CC BY 4.0', url: 'https://…' } } -->
+           themeConfig: { credit: { text: 'Name · CC BY 4.0', url: 'https://…', label: 'optional link text' } } -->
       <span v-if="$slidev.themeConfigs?.credit" class="asc-footer-credit">
-        {{ $slidev.themeConfigs.credit.text }}<template v-if="$slidev.themeConfigs.credit.url"> · <a :href="$slidev.themeConfigs.credit.url" target="_blank">{{ $slidev.themeConfigs.credit.url.replace(/^https?:\/\//, '').replace(/\/$/, '') }}</a></template>
+        {{ $slidev.themeConfigs.credit.text }}<template v-if="$slidev.themeConfigs.credit.url"> · <a :href="$slidev.themeConfigs.credit.url" target="_blank">{{ $slidev.themeConfigs.credit.label || $slidev.themeConfigs.credit.url.replace(/^https?:\/\//, '').replace(/\/$/, '') }}</a></template>
       </span>
       <span>{{ dateStr }}</span>
       <span class="asc-footer-page">{{ $page }}</span>
